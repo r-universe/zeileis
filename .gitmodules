@@ -104,6 +104,12 @@
 	path = partykit
 	url = https://codeberg.org/thothorn/partykit
 	subdir = pkg/partykit
+[submodule "psychomix"]
+	path = psychomix
+	url = https://codeberg.org/zeileis/psychomix
+[submodule "psychotools"]
+	path = psychotools
+	url = https://codeberg.org/zeileis/psychotools
 [submodule "psychotree"]
 	path = psychotree
 	url = https://codeberg.org/zeileis/psychotree
