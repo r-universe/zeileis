@@ -63,6 +63,9 @@
 [submodule "exams2forms"]
 	path = exams2forms
 	url = https://codeberg.org/zeileis/exams2forms
+[submodule "exams2ilias"]
+	path = exams2ilias
+	url = https://github.com/mchlbckr/exams2ilias
 [submodule "exams2learnr"]
 	path = exams2learnr
 	url = https://codeberg.org/zeileis/exams2learnr
