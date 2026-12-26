@@ -95,6 +95,9 @@
 	path = lagsarlmtree
 	url = https://codeberg.org/thothorn/partykit
 	subdir = pkg/lagsarlmtree
+[submodule "lmtest"]
+	path = lmtest
+	url = https://codeberg.org/zeileis/lmtest
 [submodule "model4you"]
 	path = model4you
 	url = https://codeberg.org/thothorn/partykit
